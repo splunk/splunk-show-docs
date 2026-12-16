@@ -135,7 +135,7 @@ The **Additional Settings** section allows you to enable or disable passcode aut
   </figcaption>
 </figure>
 
-Enabling this option will provide you with unique passcode for you event, which you can then copy and share with any users who do not have a Splunk.com account and are not able to sign up for one. Passcodes are unique for each event and expire at the end of the event. Your event can also have a mixture of Splunk.com enrolled users and passcode enrolled users.
+Enabling this option will provide you with unique passcode for you event, which you can then copy and share with any users who do not have a Cisco.com ID and are not able to sign up for one. Passcodes are unique for each event and expire at the end of the event. Your event can also have a mixture of Cisco.com ID enrolled users and passcode enrolled users.
 
 <img src="/splunk-show-docs/images/passcode_copy.png" alt="my_page" style="width: 60%; height: auto; display: block; margin: 0;">
 

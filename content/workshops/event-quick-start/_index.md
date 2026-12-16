@@ -15,7 +15,7 @@ This quick start guide covers:
 - [Choosing a Workshop Type](/workshops/event-quick-start/choosing-workshop-type/) - Decision guidance for selecting the right format
 - [Quick Start: Creating an Event](/workshops/event-quick-start/creating-an-event/) - Step-by-step instructions for event setup
 - [Inviting Attendees to an Event](/workshops/event-quick-start/inviting-attendees/) - How to get participants enrolled
-- [Using Passcodes for Anonymous Enrolments](/workshops/event-quick-start/anonymous-passcodes/) - Alternative enrolment method without Splunk.com accounts
+- [Using Passcodes for Anonymous Enrolments](/workshops/event-quick-start/anonymous-passcodes/) - Alternative enrolment method without a Cisco.com ID
 
 ## Quick Links
 

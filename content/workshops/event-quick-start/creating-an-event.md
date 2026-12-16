@@ -79,7 +79,7 @@ For large workshops (50+ participants) using this option will likely reduce the 
 When a user enrols in the event they are allocated an instance. To save running costs, any 'unassigned' instances that have not been allocated to a user during the enrolment process will be **automatically terminated after the time period you set here**. 
 
 {{% notice style="warning" title="Ensure Attendees Enrol" %}}
-To avoid instances being terminated during the workshop, **ensure your attendees have enrolled in the event** using either a splunk.com account or a passcode.
+To avoid instances being terminated during the workshop, **ensure your attendees have enrolled in the event** using either a Cisco.com ID or a passcode.
 {{% /notice %}}
 
 {{% notice style="info" title="Alternative: Use a Normal Workshop" %}}
@@ -88,7 +88,7 @@ If you intend on just sharing the instance details with your participants via a 
 
 #### Allow Anonymous Enrolment via Passcode
 
-<span class=conditional-note>(Applies to events only)</span> [Enable this option](/workshops/manage-events/participants/#managing-anonymous-enrolment-via-passcode) to allow attendees to enrol in your event anonymously using a Show-generated passcode, rather than a splunk.com account. 
+<span class=conditional-note>(Applies to events only)</span> [Enable this option](/workshops/manage-events/participants/#managing-anonymous-enrolment-via-passcode) to allow attendees to enrol in your event anonymously using a Show-generated passcode, rather than a Cisco.com ID. 
 
 ### 3. Review and Create
 

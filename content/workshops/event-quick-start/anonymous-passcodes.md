@@ -3,7 +3,7 @@ title = "Using Passcodes for Anonymous Enrolments"
 weight = 50
 +++
 
-Enabling this option will provide you with unique passcode for you event, which you can then copy and share with any users who do not have a Splunk.com account and are not able to sign up for one. Passcodes are unique for each event and expire at the end of the event. Your event can also have a mixture of Splunk.com enrolled users and passcode enrolled users.
+Enabling this option will provide you with unique passcode for you event, which you can then copy and share with any users who do not have a Cisco.com ID and are not able to sign up for one. Passcodes are unique for each event and expire at the end of the event. Your event can also have a mixture of Cisco.com ID enrolled users and passcode enrolled users.
 
 ## How Passcode Enrolment Works
 

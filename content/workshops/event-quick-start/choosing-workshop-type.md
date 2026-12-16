@@ -14,5 +14,5 @@ The following flowchart should help you choose the correct workshop type:
 Here's a quick summary:
 - **Normal workshop**: You want full control and will manually manage instance distribution to attendees
 - **Private event**: You have a specific invite list and want controlled access
-- **Public event**: You want to allow open enrolments from anyone with a Splunk.com account (e.g. a public event)
+- **Public event**: You want to allow open enrolments from anyone with a Cisco.com ID (e.g. a public event)
 {{% /notice %}}
