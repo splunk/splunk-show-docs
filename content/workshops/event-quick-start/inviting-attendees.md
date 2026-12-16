@@ -5,7 +5,7 @@ weight: 40
 
 ## Inviting to a Public Event  
 
-Ask users to go to `http://show.splunk.com` and log in. They will be asked to log in with their splunk.com account or enter a [passcode](/workshops/event-quick-start/anonymous-passcodes/) instead.
+Ask users to go to `https://show.splunk.com` and select **SIGN IN WITH CISCO** to sign in with their Cisco.com ID, or select **Enter a passcode instead** if you've given them a [passcode](/workshops/event-quick-start/anonymous-passcodes/).
 
 <figure style="max-width: 80%; margin: 0 0 1rem 0;">
   <img src="/splunk-show-docs/images/show_login_page.png" alt="The Splunk Show login page" style="width: 100%; height: auto; display: block; margin: 0;">
@@ -14,7 +14,7 @@ Ask users to go to `http://show.splunk.com` and log in. They will be asked to lo
   </figcaption>
 </figure>
 
-If they click on **GO TO SIGN IN** and they don't have an account, the login screen will direct them to create one.
+If they don't have a Cisco.com ID yet, they can select **Create an account** to register for one (see [Signing In](/signing-in/)).
 
 Once logged in to Show they will see the available events listed on the default page. They can filter for public or private events using the filters. 
 

@@ -5,7 +5,7 @@ weight: 10
 
 <!-- # Creating a Workshop/Event (Create Workshop Page) -->
 
-Workshops are designed as hands-on environments for groups of participants, led by Splunkers and Technical Partners. An 'event' is a type of workshop in Splunk Show that requires users to enrol in the workshop using a splunk.com account and provides a self-service method for participants to access their workshop instance information.
+Workshops are designed as hands-on environments for groups of participants, led by Splunkers and Technical Partners. An 'event' is a type of workshop in Splunk Show that requires users to enrol in the workshop using a Cisco.com ID and provides a self-service method for participants to access their workshop instance information.
 
 {{% notice style="info" title="Running an Event?" %}}
 Check out the [Splunk Show Event Quick Start Guide](/workshops/event-quick-start/) to get up and running quickly!
@@ -157,7 +157,7 @@ This section allows you select what type of workshop you want to run. The follow
 
   <img src="/splunk-show-docs/images/workshop_type_normal.png" alt="my_page" style="width: 40%; height: auto; display: block; margin: 0;">
   
-  A "traditional" workshop where you request a specific number of workshop instances up front. <span class="text-red">No Splunk.com account is required.</span> Once provisioned, instance details and access information must be [downloaded as a csv file](/workshops/managing-workshops/#obtain-a-list-of-instances-for-a-normal-workshop) for distribution to participants of the workshop. No record of participants is kept by Show (as there is no enrolment) - it's all down to you!
+  A "traditional" workshop where you request a specific number of workshop instances up front. <span class="text-red">No Cisco.com ID is required.</span> Once provisioned, instance details and access information must be [downloaded as a csv file](/workshops/managing-workshops/#obtain-a-list-of-instances-for-a-normal-workshop) for distribution to participants of the workshop. No record of participants is kept by Show (as there is no enrolment) - it's all down to you!
 
   {{% notice style="tip" title="Ideal For" %}}
   **Ideal for:** "Old school" workshops where you're happy to manually manage instances and hand out credentials to participants.
@@ -167,9 +167,9 @@ This section allows you select what type of workshop you want to run. The follow
 
   <img src="/splunk-show-docs/images/workshop_type_private_event.png" alt="my_page" style="width: 40%; height: auto; display: block; margin: 0;">
 
-  A workshop that allows you to invite participants to an 'event' within Splunk Show. <span class="text-red">A Splunk.com account is required. Enable 'Allow anonymous Enrolment via Passcode' at the bottom of the *Create workshop* if you need to allow users to enrol without a Splunk.com account.</span> Invited participants can either use a direct link to access and enrol in the workshop event or you can invite them individually via their email address. When you use the email invite method invitees will receive an email to enrol in the event. You will also get a CSV list of enrolled users at the end of the workshop.
+  A workshop that allows you to invite participants to an 'event' within Splunk Show. <span class="text-red">A Cisco.com ID is required. Enable 'Allow anonymous Enrolment via Passcode' at the bottom of the *Create workshop* page if you need to allow users to enrol without a Cisco.com ID.</span> Invited participants can either use a direct link to access and enrol in the workshop event or you can invite them individually via their email address. When you use the email invite method invitees will receive an email to enrol in the event. You will also get a CSV list of enrolled users at the end of the workshop.
 
-  On the day of the event, instances will be spun up and participants can log in to Show (using their splunk.com account) to access their assigned instance information.
+  On the day of the event, instances will be spun up and participants can log in to Show (using their Cisco.com ID) to access their assigned instance information.
 
   {{% notice style="tip" title="Ideal For" %}}
   **Ideal for:** Workshops where you want to limit enrolments to only those who have the event link or who have been directly invited.
@@ -179,31 +179,21 @@ This section allows you select what type of workshop you want to run. The follow
 
   <img src="/splunk-show-docs/images/workshop_type_public_event.png" alt="my_page" style="width: 40%; height: auto; display: block; margin: 0;">
 
-  Similar to private events but requires no invitation as anyone who logs in to Splunk Show (using a Splunk.com account) can see and enrol in the workshop event. <span class="text-red">A Splunk.com account is required. Enable 'Allow anonymous Enrolment via Passcode' at the bottom of the *Create workshop* page if you need to allow users to enrol without a Splunk.com account.</span> You will also get a CSV list of enrolled users at the end of the workshop (passcode authenticated users will appear as anonymous users.
+  Similar to private events but requires no invitation as anyone who logs in to Splunk Show (using a Cisco.com ID) can see and enrol in the workshop event. <span class="text-red">A Cisco.com ID is required. Enable 'Allow anonymous Enrolment via Passcode' at the bottom of the *Create workshop* page if you need to allow users to enrol without a Cisco.com ID.</span> You will also get a CSV list of enrolled users at the end of the workshop (passcode authenticated users will appear as anonymous users).
 
   {{% notice style="tip" title="Ideal For" %}}
   **Ideal for:** Public workshops/events where you want to allow open enrolments.
   {{% /notice %}}
 
-  {{% notice style="note" title="Splunk.com Accounts" %}}
-  For further guidance on customer sign ups at Splunk.com please see [Splunk.com Registration Best Practices](https://splk.it/RegistrationBestPractices).
-
-  **Splunkers:** If customers have followed the registration best practices above and still experience registration messages such as the one in the screenshot below please reach out to #dpl-screening-issues in Slack for support.
-
-  <figure style="max-width: 100%; margin: 0 0 1rem 0;">
-    <img src="/splunk-show-docs/images/sign_up_message.png" alt="Example screening message during a splunk.com account registration" style="width: 100%; height: auto; display: block; margin: 0;">
-    <figcaption style="text-align: center; font-size: 0.9em; color: var(--MENU-SECTIONS-LINK-color); margin-top: 0.5rem; font-style: italic;">
-      Example screening message during a splunk.com account registration
-    </figcaption>
-  </figure>
-
+  {{% notice style="note" title="Cisco.com IDs" %}}
+  Attendees who don't have a Cisco.com ID can select **Create an account** on the Splunk Show sign-in page, or register in advance. For the full sign-in steps, see [Signing In](/signing-in/)
   {{% /notice %}}
   
-  {{% expand title="Choosing a Workshop Type" %}}
-  Follow this flow to decide which workshop format is best for your activity:
+{{% expand title="Choosing a Workshop Type" %}}
+Follow this flow to decide which workshop format is best for your activity:
 
-  ![decision flow](/splunk-show-docs/images/show_workshop_decision_flow.png)
-  {{% /expand %}}
+![decision flow](/splunk-show-docs/images/show_workshop_decision_flow.png)
+{{% /expand %}}
 
 ### Provisioning time
 <img src="/splunk-show-docs/images/provisioning_time.png" alt="my_page" style="width: 80%; height: auto; display: block; margin: 0;">
@@ -280,7 +270,7 @@ Event end time = Provisioning Start + TTL (Lifetime)
     </figure>
   </div>
 
-* **Allow Anonymous Enrollment via Passcode** - <span class="conditional-note">(applies to events only)</span> enable this option to allow attendees to enrol in your event anonymously using a Show-generated passcode, rather than a Splunk.com account. See [Managing Anonymous Enrolment via Passcode](/workshops/manage-events/participants/#managing-anonymous-enrolment-via-passcode) for more information on this feature.
+* **Allow Anonymous Enrollment via Passcode** - <span class="conditional-note">(applies to events only)</span> enable this option to allow attendees to enrol in your event anonymously using a Show-generated passcode, rather than a Cisco.com ID. See [Managing Anonymous Enrolment via Passcode](/workshops/manage-events/participants/#managing-anonymous-enrolment-via-passcode) for more information on this feature.
 
 ## Review
 <figure style="max-width: 100%; margin: 0 0 1rem 0;">
