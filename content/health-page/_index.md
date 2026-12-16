@@ -22,7 +22,7 @@ The Health page is available to logged in Splunker and Partner users. Public use
 
 ## Why use the Health page?
 
-Show users oftem hear about failures, but you rarely see how many stack requests went through successfully — which is the vast majority.
+Show users often hear about failures, but you rarely see how many stack requests went through successfully — which is the vast majority.
 
 The Health page shows recent provisioning stats across the platform, so you can understand overall Splunk Show health at a glance and put a reported issue in context.
 
