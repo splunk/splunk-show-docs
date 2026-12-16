@@ -28,22 +28,6 @@ The Health page shows recent provisioning stats across the platform, so you can 
 
 ## What the Health page shows
 
-| Panel | What it tells you |
-|---|---|
-| **Current provisioning success rate** (last hour), split by Cloud and On-prem | How healthy Splunk Show is right now in terms of stack provisioning |
-| **Total stacks** (last 30 days), split by Successful and Errored | How healthy Splunk Show has been over the last 30 days |
-| **Stacks distribution** (last 30 days) | How the last 30 days of requests split across demos, workshops, and POV requests |
-| **Provisioning success trend** (last 30 days), with a tab for each infrastructure type | Daily results, so you can spot any days where we had issues (and the days when we didn't!) |
-| **Most popular templates** (last 30 days), with a tab for demos, workshops, and click-throughs | Which templates are the most popular and how healthy they were, by provisioning success rate |
-
-The date and time at the top right of the page show when the 30-day stats were last updated.
-
-{{% notice style="tip" title="Hover for definitions" %}}
-Hover over the **ⓘ** icon next to any panel title to see exactly what that panel counts.
-
-<img src="/splunk-show-docs/images/health_tooltip.png" alt="Tooltip on the Total stacks panel" style="max-width: 40%; height: auto; display: block; margin: 0.5rem 0 0 0;">
-{{% /notice %}}
-
 ### Current provisioning success rate
 
 <img src="/splunk-show-docs/images/health_current_rate.png" alt="Current provisioning success rate panel" style="max-width: 40%; height: auto; display: block; margin: 0 0 1rem 0;">
@@ -66,6 +50,12 @@ The total number of demo, workshop, and event stacks requested in the last 30 da
 * **Errored** - the stack failed to start at least once (almost always when it was first spun up), even if a restart fixed it later
 
 POV requests and click-throughs aren't stacks, so they aren't included.
+
+{{% notice style="tip" title="Hover for definitions" %}}
+Hover over the **ⓘ** icon next to any panel title to see exactly what that panel counts.
+
+<img src="/splunk-show-docs/images/health_tooltip.png" alt="Tooltip on the Total stacks panel" style="max-width: 40%; height: auto; display: block; margin: 0.5rem 0 0 0;">
+{{% /notice %}}
 
 ### Stacks distribution
 
