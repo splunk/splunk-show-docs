@@ -1,6 +1,6 @@
 ---
 title: "Public Page"
-weight: 50
+weight: 55
 icon: "globe"
 ---
 
